@@ -1,0 +1,105 @@
+name: art_gallery
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.2.1  # Сумісна версія з firebase_auth ^6.1.2
+  firebase_auth: ^6.1.2  # Остання стабільна версія
+  firebase_analytics: ^12.0.4  # Оновлено до сумісної версії
+  sentry_flutter: ^9.8.0
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.1
+  hive_generator: ^2.0.0
+  build_runner: ^2.4.6
+  cloud_firestore: 6.1.0
+  supabase_flutter: ^2.5.0
+  image_picker: ^1.0.7
+  uuid: ^4.2.1
+  intl: ^0.20.2
+  http: ^1.1.0
+  dio: ^5.3.2  
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sentry_dart_plugin:
+    git:
+      url: https://github.com/getsentry/sentry-dart-plugin.git
+      ref: main
+
+sentry:
+  upload_debug_symbols: false
+  upload_source_maps: true
+  upload_sources: false
+  org: lpnu-tm
+  project: flutter
+  auth_token: 88fdfc32bb8d11f0843616116b81b828
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/welcome_image.png
+    - assets/icons/loop.png
+    - assets/icons/profile_icon.png
+    - assets/icons/create_collection.png
+    - assets/icons/fav.png
+    - assets/icons/create_photo.png
+    - assets/icons/bell.png
+    - assets/icons/pencil.png
+    - assets/icons/autor.png
+    - assets/icons/heart.png
+    - assets/icons/about_us.png
+    - assets/icons/heart_empty.png
+    
+    - assets/photos/urban_geometry.jpg
+    - assets/photos/digital_dreams.jpg
+    - assets/photos/neon_reflections.jpg
+    - assets/photos/minimalist_waves.jpg
+    - assets/photos/cyberpunk_alley.jpg
+    - assets/photos/fractal_universe.jpg
+    - assets/photos/glass_architecture.jpg
+    - assets/photos/data_flow.jpg
+    
+    # Collections main images
+    - assets/collections/contemporary_architecture.jpg
+    - assets/collections/digital_art_revolution.jpg
+    - assets/collections/urban_exploration.jpg
+    - assets/collections/minimalist_expressions.jpg
+    - assets/collections/futuristic_visions.jpg
+    - assets/collections/abstract_emotions.jpg
+    
+    # Collection sub-photos
+    - assets/collections/shanghai_tower.jpg
+    - assets/collections/dubai_skyline.jpg
+    - assets/collections/london_shard.jpg
+    - assets/collections/neural_networks.jpg
+    - assets/collections/code_poetry.jpg
+    - assets/collections/virtual_reality.jpg
+    - assets/collections/tokyo_nights.jpg
+    - assets/collections/newyork_flow.jpg
+    - assets/collections/berlin_walls.jpg
+    - assets/collections/white_space.jpg
+    - assets/collections/simple_lines.jpg
+    - assets/collections/monochrome.jpg
+    - assets/collections/neon_city.jpg
+    - assets/collections/android_dreams.jpg
+    - assets/collections/hologram_world.jpg
+    - assets/collections/color_storm.jpg
+    - assets/collections/silent_whisper.jpg
+    - assets/collections/chaos_theory.jpg
