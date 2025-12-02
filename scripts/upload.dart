@@ -1,7 +1,7 @@
 // scripts/upload_to_firestore_full_photos.dart
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_core/firebase_core.dart';
-import '../firebase_options.dart';
+import '../lib/firebase_options.dart';
 
 void main() async {
   await Firebase.initializeApp(
